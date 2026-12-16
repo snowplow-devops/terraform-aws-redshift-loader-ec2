@@ -37,6 +37,12 @@ Normally, this module would be used as part of our [quick start guide](https://d
 See example below:
 
 ```hcl
+module "enriched_stream" {
+  source = "snowplow-devops/kinesis-stream/aws"
+
+  name = "enriched-stream"
+}
+
 # Note: This should be the same bucket that is used by the transformer to produce data to load
 module "s3_pipeline_bucket" {
   source = "snowplow-devops/s3-bucket/aws"
@@ -98,7 +104,7 @@ module "rs_loader" {
 
   redshift_host               = "<HOST>"
   redshift_database           = "<DATABASE>"
-  redshift_port               = <PORT>
+  redshift_port               = 5439
   redshift_schema             = "<SCHEMA>"
   redshift_loader_user        = "<LOADER_USER>"
   redshift_password           = "<PASSWORD>"
