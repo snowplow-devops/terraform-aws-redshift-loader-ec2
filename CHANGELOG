@@ -1,3 +1,11 @@
+Version 0.4.5 (2026-12-16)
+--------------------------
+Add Greptile change management config
+Bump snowplow-devops/telemetry/snowplow module to 0.6.5
+Bump snowplow-devops/ec2-instance-type-metrics/aws module to 0.1.5
+Bump snowplow-devops/service-ec2/aws module to 0.3.7
+Fix undefined stream and port in README example
+
 Version 0.4.4 (2026-12-16)
 --------------------------
 Fix module_version, which still reported the previous release in 0.4.3
